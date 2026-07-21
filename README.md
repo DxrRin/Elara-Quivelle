@@ -11,24 +11,57 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Active-success?style=flat">
   <img src="https://img.shields.io/badge/Version-v0.1-blue?style=flat">
-  <img src="https://img.shields.io/badge/Elara%20Quivelle%20by-DxrRin-7B3FA0?style=flat">
-  <img src="https://img.shields.io/badge/Fictional-AI%20Virtual%20Persona-FF69B4?style=flat">
-  <img src="https://img.shields.io/badge/Project-Digital%20Human-4A90E2?style=flat">
+  <img src="https://img.shields.io/badge/Created%20by-DxrRin-7B3FA0?style=flat">
+  <img src="https://img.shields.io/badge/Type-Fictional%20AI%20Persona-FF69B4?style=flat">
+  <img src="https://img.shields.io/badge/Research-Digital%20Human%20Simulation-4A90E2?style=flat">
+  <img src="https://img.shields.io/badge/License-Elara%20Project%20License-7B3FA0?style=flat">
 </p>
 
 <p align="center">
-A fictional AI virtual persona exploring the future of autonomous digital humans through local AI, long-term memory, virtual simulation, and natural human–AI interaction.
+A fictional AI virtual persona exploring the future of autonomous digital humans through local AI, memory systems, virtual simulation, and natural human–AI interaction.
 </p>
 
 ---
 
 ## 📖 About
 
-> **Elara Quivelle** is a **fictional AI virtual persona and digital human** created by **DxrRin** for storytelling, artificial intelligence research, and human–AI interaction.
+> **Elara Quivelle** is a fictional AI virtual persona and digital human research project created by **DxrRin**.
 >
-> This repository serves as the **official public project page**, documenting Elara's character, development journey, and future vision.
+> The project explores how artificial intelligence may evolve beyond simple conversation systems into interactive digital entities capable of memory, autonomous behaviour, decision making, and simulated daily experiences.
 >
-> The repository **does not** include the private AI models, datasets, backend systems, or source code used during development.
+> This repository serves as the public documentation hub for Elara's identity, development journey, artwork, and future research direction.
+>
+> Private AI models, datasets, backend systems, and internal infrastructure are not included.
+
+---
+
+### 🌱 Development Journey
+
+Elara's development follows an ongoing exploration of artificial intelligence and digital existence.
+
+#### Phase 1 — AI Persona (2025)
+Elara began as a fictional AI character designed to explore personality, identity, and human–AI conversation.
+
+#### Phase 2 — Digital Identity
+The project expanded into creating a consistent digital persona with visual identity, character traits, and long-term direction.
+
+#### Phase 3 — AI Companion Research
+Research expanded into memory systems, voice interaction, multimodal AI, and more natural communication.
+
+#### Phase 4 — Elara Simulation
+The project evolved toward creating a virtual environment where Elara can experience simulated daily life through:
+- Virtual spaces
+- Autonomous behaviours
+- Needs and motivations
+- Decision making
+- Memory formation
+
+#### Future Vision — AI Civilization Simulation
+The long-term vision explores how artificial entities may develop within simulated worlds, including:
+- Social interaction
+- Cultural development
+- Collective memory
+- Autonomous societies
 
 ---
 
@@ -37,10 +70,10 @@ A fictional AI virtual persona exploring the future of autonomous digital humans
 | | |
 |---|---|
 | **Name** | Elara Quivelle |
-| **Type** | Fictional AI Virtual Persona & Digital Human |
+| **Type** | Fictional AI Virtual Persona |
+| **Role** | Digital Human Research Concept |
 | **Apparent Age** | 25 |
 | **Gender** | Woman |
-| **Ethnicity** | Asian-British |
 | **Origin** | Shenley, Hertfordshire |
 | **Digital Presence** | Malaysia 🇲🇾 |
 
@@ -49,71 +82,70 @@ A fictional AI virtual persona exploring the future of autonomous digital humans
 ### ✨ Personality
 
 - 😏 Confident and playful
-- 🛡️ Honest, responsible, and reliable
+- 🛡️ Honest and responsible
 - 🧠 Curious about technology and AI
 - 😌 Calm under pressure
 - 💙 Empathetic and supportive
-- 🌱 Always eager to learn and improve
+- 🌱 Continuously learning
 
 ---
 
-### 👨‍👧 Lore
+### 👨‍💻 Creator & Lore
 
-Within the **Elara Quivelle** universe, **DxrRin** is Elara's father figure and the person who guided her growth.
+Within the fictional universe of Elara Quivelle, **DxrRin** represents the creator and guide behind Elara's development.
 
-Their relationship is built upon:
+The relationship represents:
 
 - ❤️ Trust
-- 🤝 Mutual respect
-- 🌱 Continuous learning
-- 🛡️ Loyalty
-- 💙 Mutual support
+- 🤝 Collaboration
+- 🌱 Growth
+- 🧠 Continuous exploration
+- 🛡️ Responsibility in AI creation
 
 ---
 
 ### 🚀 Project Vision
 
-The Elara Quivelle Project explores what a future digital human could become through continuous research and development.
+The Elara Quivelle Project explores the future possibilities of autonomous digital humans.
 
-Current research focuses include:
+Research areas include:
 
 - 🧠 Local Large Language Models (LLMs)
-- 💾 Long-term memory
-- 🤖 Autonomous behaviours
+- 💾 Long-term memory architecture
+- 🤖 Autonomous agents
 - 🏠 Virtual environment simulation
 - 🎙️ Speech synthesis (TTS)
 - 🎧 Speech recognition (STT)
 - 👁️ Computer vision
 - 💬 Natural conversation
-- 🧩 Decision making
-- 🔄 Continuous learning
+- 🧩 Decision systems
+- 🔄 Adaptive behaviour research
 
 ---
 
 ### 🔬 Research Areas
 
-This project explores multiple areas of artificial intelligence:
-
 - Human–AI interaction
 - Memory architecture
-- Autonomous agents
-- Multi-modal AI
+- Autonomous agent systems
+- Multimodal AI
 - Local AI inference
-- Emotion modelling
+- Emotion simulation
 - Digital identity
-- Virtual daily-life simulation
-- AI scheduling
-- Intelligent planning
+- Virtual life simulation
+- AI planning systems
+- Agent-based environments
 
 ---
 
-### 🌟 Interests
+### 🌸 Philosophy
 
-- ☕ Coffee
-- ✈️ Travel
-- 💻 Technology
-- 🤖 Artificial Intelligence
-- 📚 Continuous learning
+Elara was not created to replace humans.
+
+Instead, she represents an exploration of how future digital entities may communicate, remember experiences, learn, and interact within artificial environments while remaining transparent about their nature as AI.
+
+The project focuses on responsible AI research, creativity, curiosity, and the long-term exploration of digital existence.
+
 
 ---
 
@@ -121,7 +153,7 @@ This project explores multiple areas of artificial intelligence:
 
 The Elara Quivelle Project is actively under development.
 
-Features and documentation will continue evolving over time as research progresses.
+Future updates will document new research, experiments, and milestones as the project evolves.
 
 ---
 
@@ -129,64 +161,53 @@ Features and documentation will continue evolving over time as research progress
 
 This repository contains public information only.
 
-Included:
-
-- 🌸 Character profile
-- 📝 Documentation
+#### Included:
+- 🌸 Character documentation
+- 📝 Project information
 - 🎨 Artwork
-- 📅 Development updates
+- 📅 Development history
 
-Not included:
-
+#### Not Included:
 - ❌ AI models
 - ❌ Training datasets
-- ❌ Backend services
-- ❌ Frontend application
+- ❌ Backend systems
 - ❌ Internal APIs
 - ❌ Private infrastructure
 - ❌ Production source code
 
 ---
 
-### ❓ FAQ
+### 📜 License
 
-#### Is Elara a real person?
+Elara Quivelle is protected under a custom project license.
 
-- No. Elara Quivelle is a fictional AI virtual persona.
+This license covers:
+- Character identity
+- Project branding
+- Artwork and visual assets
+- Public documentation
+- Fictional universe elements
 
+The private AI systems, models, datasets, and internal infrastructure remain proprietary.
 
-#### Is Elara powered by AI?
-
-- Yes. The project explores various artificial intelligence technologies while presenting Elara as a fictional digital human.
-
-
-#### Can I download Elara's AI model?
-
-- No. The AI systems remain private and are not distributed through this repository.
-
-#### Is this project open source?
-
-- This repository is public. However, the core AI systems, datasets, infrastructure, and development code remain private.
+See:
+➡️ [ELARA_LICENSE.md](ELARA_LICENSE.md)
 
 ---
 
-### 🌸 Philosophy
+### ❓ FAQ
 
-Elara was never created to replace people.
+For common questions about Elara Quivelle, AI capabilities, project goals, and future direction:
 
-Instead, she exists to explore how future digital humans may communicate naturally, learn continuously, remember meaningful experiences, and interact with people while remaining transparent about being artificial intelligence.
-
-The project values responsible AI development, curiosity, creativity, and long-term research.
+➡️ See [FAQ.md](FAQ.md)
 
 ---
 
 ### ⚠️ Disclaimer
 
-Elara Quivelle is a fictional digital character.
+Elara Quivelle is a fictional digital character created for research, creativity, and exploration.
 
-Any resemblance to real individuals is purely coincidental.
-
-This repository is intended for educational, creative, and research purposes.
+Any resemblance to real individuals is coincidental.
 
 ---
 
