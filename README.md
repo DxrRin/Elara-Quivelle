@@ -7,6 +7,12 @@
   />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Elara%20Quivelle%20by-DxrRin-7B3FA0?style=flat">
+  <img src="https://img.shields.io/badge/Fictional-AI%20Virtual%20Persona-FF69B4?style=flat">
+  <img src="https://img.shields.io/badge/Project-Digital%20Human-4A90E2?style=flat">
+</p>
+
 > **Elara Quivelle** is a **fictional AI virtual persona and digital human** created for storytelling, AI research, and human–AI interaction.
 >
 > This repository serves as the **official public project page**, documenting Elara's character, development journey, and future vision. It does **not** include the private source code, AI models, or internal systems behind the project.
